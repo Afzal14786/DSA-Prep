@@ -266,3 +266,15 @@ Testing N = 1000000
 ---  
 
 *“ربِّ زِدْنِي عِلْمًا” – “My Lord, increase me in knowledge.”*
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [main.cpp](main.cpp)
+- [union-by-rank-and-pathcompression.cpp](union-by-rank-and-pathcompression.cpp)
+
+<!-- END GENERATED CODE INDEX -->
