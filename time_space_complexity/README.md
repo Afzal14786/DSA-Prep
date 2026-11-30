@@ -47,7 +47,9 @@ e. `O(n^2)` : polynomial time complexity.
 f. `O(2^n)` : exponential time complexty
 g `O(n!)`   :   Wrost Case Time Complexty  
 
-![Time Complexity Graph](https://miro.medium.com/v2/resize:fit:1400/1*dWet_YU-5072Kcko7LzsuQ.jpeg "Time Complexty Graph")  
+![Illustrative growth curves for linear, n log n, and quadratic work](../assets/complexity.svg)
+
+*The curves compare asymptotic growth as input size increases.*
 
 ## Space Complexty  
 **It is the amount of space taken by the an algorithm as a function of input `n`**.  
@@ -261,3 +263,10 @@ Here is some recurrence relation
 Here is some recurrence relation  
 `1. T(n) = T(n/2) + n`      Time Complexity = `O(n)`  
 `2. T(n) = 2T(n/2) + n^2`   Time Complexity = `O(n^2)`
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+No C++ source or header files are stored directly in this guide’s section. See its linked topic guides for implementations.
+
+<!-- END GENERATED CODE INDEX -->
