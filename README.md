@@ -1,71 +1,54 @@
-# Welcome to My DSA Journey!  
+# DSA Revision and Practice
 
-_This repository is a comprehensive collection of my efforts in `Data Structures and Algorithms (DSA)`. It's designed to be a personal learning log, a reference for common DSA concepts, and a place to showcase solutions to various algorithmic problems._  
+![DSA topics banner](./assets/DSA_Banner.jpg)
 
-![DSA Banner](./assets/DSA_Banner.jpg)  
-
-### What you will find here  
-_This repository is organized by DSA topics, with each topic having its own dedicated folder. Inside each topic folder, you'll find:_  
-
-* **Detailed Explanations:** A `README.md` file explaining the core concepts, common algorithms, and problem-solving approaches related to that topic.  
-
-* **Code Implementations:** Solutions to various problems, typically implemented in C++.  
-
-### Navigating the Repository  
-You can explore specific DSA topics by clicking on the links below. Each link will take you to the README.md file for that topic, providing an overview and links to the relevant code files.  
-
-##
-
-### DSA Topics  
-**Here are the topics covered in this repository:**  
-
-1. [Sorting Techniques](./Sorting/README.md)  
-2. [Arrays](./Arrays/README.md)  
-3. [Backtracking](./Backtraking/README.md)  
-4. [Recursion](./Recursion/README.md)  
-5. [Divide And Conquer](./Divide_Conquer/README.md)  
-6. [Time And Space Complexity](./Time-Space-Complexity/README.md)  
-7. [Bitwise](./Bitwise/README.md)  
-8. [Linked List](./LinkedList/README.md)
-9. [Matrices](./Matrices/README.md)
-10. [Stack](./Stack/README.md)
-11. [Queue](./Queues/README.md)
-12. [Tree](./Tree/README.md)
-13. [Heap/Priority Queue](./Heap/README.md)
-14. [Hashing](./Hashing/README.md)
-15. [Trie](./Tries/README.md)  
-16. [Graph](./Graph/README.md)  
-
-### How to Use This Repository  
-****
-* **For Learning :** Feel free to browse through the topics, read the explanations, and examine the code implementations.  
-
-* **For Referance :** If you need a quick refresher on a specific algorithm or data structure, this repository can serve as a handy reference.  
-
-### Connect with Me  
-[![Mail Me](https://img.shields.io/badge/Contact-blue?style=social&logo=gmail)](mailto:mdafzal14777@gmail.com)  
-
-Follow Me On :  
-
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/mdafzal14786)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mdafzal14786)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/mdafzal14786)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116.svg?logo=leetcode&logoColor=black")](https://leetcode.com/ansari_afzal)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=facebook&logoColor=white")](https://facebook.com/mdafzal14786)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=twitter&logoColor=white)](https://twitter.com/mdafzal14786)
-[![Medium](https://img.shields.io/badge/Medium-12100E.svg?logo=medium&logoColor=white)](https://medium.com/@mdafzal14786)
+*A visual overview of the algorithms and data structures collected here.*
 
 
+A C++ learning archive for data structures, algorithms, and problem solving. Topic folders contain concept notes, from-scratch implementations, and practice solutions. Some solution files intentionally keep more than one approach together so the approaches can be compared.
 
-**This Repository is Maintain By Me [Md Afzal Ansari](https://github.com/Afzal14786)**
+## Start here
 
+- **Learn by topic:** use the topic guide links below, then follow its code index to the implementation or problem file.
+- **Review problem solutions:** browse the [LeetCode monthly index](./leetcode/README.md).
+- **Find a specific file:** topic guides provide code indexes for their C++ files, grouped by subfolder; nested guides index their own files. The code files are independent examples rather than one combined application.
 
-### How To Clone  
+## Topic guides
 
-`Open your terminal and paste the following links`
-****
-```
-git clone https://github.com/Afzal14786/DSA-Revision.git
+| Topic | Guide | What it covers |
+|---|---|---|
+| Arrays | [arrays](./arrays/README.md) | 1D and 2D arrays, vectors, and array problems |
+| Backtracking | [backtraking](./backtraking/README.md) | N-Queens, Sudoku, subsets, permutations, and maze search |
+| Bitwise | [bitwise](./bitwise/README.md) | Bit operations, masks, and bitwise practice problems |
+| Divide and conquer | [divide_conquer](./divide_conquer/README.md) | Binary search, merge sort, quicksort, and related problems |
+| Disjoint sets | [disjoints](./disjoints/README.md) · [DSU](./dsu/README.md) | Disjoint-set examples, union-find, and applications |
+| Dynamic programming | [dp](./dp/README.md) | Knapsack, LCS, Catalan numbers, matrix-chain problems, and tree DP |
+| Graphs | [graph](./graph/README.md) | Representations, traversal, shortest paths, spanning trees, and graph problems |
+| Hashing | [hashing](./hashing/README.md) | Hash maps, sets, and frequency/prefix-sum problems |
+| Heaps | [heap](./heap/README.md) | Heap operations, heap sort, and priority-queue problems |
+| Linked lists | [linked_list](./linked_list/README.md) | Singly and doubly linked lists, operations, and matrix example |
+| Matrices | [matrices](./matrices/README.md) | Special matrix representations and operations |
+| Queues | [queue](./queue/README.md) | Queue implementations and queue-based problems |
+| Recursion | [recursion](./recursion/README.md) | Recursive fundamentals and recursive problem solving |
+| Segment trees | [segment_tree](./segment_tree/README.md) | Range queries, updates, and segment-tree problems |
+| Sorting | [sorting](./sorting/README.md) | Comparison and non-comparison sorting algorithms |
+| Stacks | [stack](./stack/README.md) | Stack implementations, conversions, and stack problems |
+| DSA patterns | [dsa_patterns](./dsa_patterns/README.md) | Two-pointer and fast/slow-pointer patterns |
+| Time and space complexity | [time_space_complexity](./time_space_complexity/README.md) | Complexity analysis and recurrence relations |
+| Trees | [tree](./tree/README.md) | Binary trees, BSTs, AVL trees, traversal, and tree problems |
+| Tries | [tries](./tries/README.md) | Trie implementation, prefix search, and word break |
 
-cd DSA-Revision  
-```
+## LeetCode solutions
+
+The [LeetCode index](./leetcode/README.md) lists the monthly collections and links every solution file. Files named `dayN.cpp` include the problem link in the source where available; newer collections use descriptive problem filenames.
+
+## Repository conventions
+
+- Most code is C++ and uses standard-library containers and algorithms.
+- A file with `main()` is generally a runnable demonstration. Many problem files instead provide a judge-style `Solution` class and are meant to be submitted with the platform's expected interface.
+- Some files contain several alternative implementations of the same problem. This is intentional: compare the approaches in the same file and select the relevant implementation when using it on a judge.
+- There is no single project-wide build or test command. Build or submit individual examples as appropriate for their format.
+
+## Assets and attribution
+
+Illustrations used by the topic notes are in [assets](./assets/). The collection is maintained as a personal study reference; see [LICENSE](./LICENSE) for repository licensing details.
