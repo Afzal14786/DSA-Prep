@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">An array: indexed contiguous values</title>
+<desc id="desc">Indexing gives direct access to an element; insertion in the middle may require shifting later values.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">An array: indexed contiguous values</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Indexing gives direct access to an element; insertion in the middle may require shifting later values.</text>
+<text x="137" y="139" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="600">0</text>
+<rect x="94" y="153" width="86" height="66" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="137" y="194" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">12</text>
+<text x="265" y="139" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="600">1</text>
+<rect x="222" y="153" width="86" height="66" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="265" y="194" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">7</text>
+<text x="393" y="139" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="600">2</text>
+<rect x="350" y="153" width="86" height="66" rx="10" fill="#d9f2ed" stroke="#36a99a" stroke-width="2"/>
+<text x="393" y="194" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">24</text>
+<text x="521" y="139" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="600">3</text>
+<rect x="478" y="153" width="86" height="66" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="521" y="194" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">9</text>
+<text x="649" y="139" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="600">4</text>
+<rect x="606" y="153" width="86" height="66" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="649" y="194" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">18</text>
+<text x="777" y="139" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="600">5</text>
+<rect x="734" y="153" width="86" height="66" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="777" y="194" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">31</text>
+<text x="478" y="260" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="17" font-weight="700">array[i] → value at index i</text>
+</svg>
