@@ -2,7 +2,9 @@
 
 A **linked list** is a linear collection of data elements whose order is not given by their physical placement in memory. Instead, each element points to the next. It is a data structure consisting of a collection of nodes which together represent a sequence.  
 
-![Linked list image](https://framerusercontent.com/images/tLmeI11H447kbfs3gNzhsLt5hLE.png)
+![Linked list nodes connected by pointers](../assets/linked-list.svg)
+
+*Nodes hold values and links; the tail points to null.*
 
 1. It is a **linear dynamic data structure**  
 2. The number of **nodes** in a linked list is not fixed, means that it can grow and shrink on demand.  
@@ -28,9 +30,9 @@ And we know that linked list store the data in sequence but all the data is stor
 1. **Implementing Other Data Structures 🧩**  
 
     - Linked List is often used implementing other abstract data structures.
-    - **[Stack Data Structure](../Stack/README.md)** : A stack follows a "Last-In, First-Out" (LIFO) principle. Implementing a stack with a linked list is very efficient. Pushing (adding) and popping (removing) an element just involves adding or removing a node from the head of the list, which is an O(1) operation (constant time). An array-based stack can suffer from overflow if its fixed size is exceeded .  
+    - **[Stack Data Structure](../stack/README.md)** : A stack follows a "Last-In, First-Out" (LIFO) principle. Implementing a stack with a linked list is very efficient. Pushing (adding) and popping (removing) an element just involves adding or removing a node from the head of the list, which is an O(1) operation (constant time). An array-based stack can suffer from overflow if its fixed size is exceeded .
 
-    - **[Queues Data Structure](../Queues/README.md)** : A queue follows a "First-In, First-Out" (FIFO) principle. A linked list is perfect for this. Enqueue (adding an element) happens at the tail (end) of the list, and dequeue (removing an element) happens at the head (start). Both are O(1) operations. 
+    - **[Queues Data Structure](../queue/README.md)** : A queue follows a "First-In, First-Out" (FIFO) principle. A linked list is perfect for this. Enqueue (adding an element) happens at the tail (end) of the list, and dequeue (removing an element) happens at the head (start). Both are O(1) operations.
 
 2. **Dynamic Memory Allocation 💾**  
 
@@ -137,4 +139,43 @@ We can implement linked list using `classes` and `STL`**(Standerd Template Libra
 
 -   **In this section we'll first use own defined classes for implementing the Linked List then latter on we'll be using `STL` for solving any problems in LL.**  
 
-***Follow the [implementation of basic function in linked list](./SinglyLinkedList/Question/Basic_Functions/README.md)*** 
+***Follow the [implementation of basic function in linked list](./singly_linkedlist/questions/basic_functions/README.md)***
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### `doubly_linkedlist`
+
+- [doubly_linkedlist/DoublyLinkedListImplement.h](doubly_linkedlist/DoublyLinkedListImplement.h)
+- [doubly_linkedlist/DoublyNode.h](doubly_linkedlist/DoublyNode.h)
+- [doubly_linkedlist/main.cpp](doubly_linkedlist/main.cpp)
+
+### `doubly_linkedlist/basic_operations`
+
+- [doubly_linkedlist/basic_operations/back.cpp](doubly_linkedlist/basic_operations/back.cpp)
+- [doubly_linkedlist/basic_operations/deleteDNode.cpp](doubly_linkedlist/basic_operations/deleteDNode.cpp)
+- [doubly_linkedlist/basic_operations/DoublyListSize.cpp](doubly_linkedlist/basic_operations/DoublyListSize.cpp)
+- [doubly_linkedlist/basic_operations/front.cpp](doubly_linkedlist/basic_operations/front.cpp)
+- [doubly_linkedlist/basic_operations/insert.cpp](doubly_linkedlist/basic_operations/insert.cpp)
+- [doubly_linkedlist/basic_operations/pop_back.cpp](doubly_linkedlist/basic_operations/pop_back.cpp)
+- [doubly_linkedlist/basic_operations/pop_front.cpp](doubly_linkedlist/basic_operations/pop_front.cpp)
+- [doubly_linkedlist/basic_operations/push_back.cpp](doubly_linkedlist/basic_operations/push_back.cpp)
+- [doubly_linkedlist/basic_operations/push_front.cpp](doubly_linkedlist/basic_operations/push_front.cpp)
+
+### `matrices`
+
+- [matrices/SparseMatrix.cpp](matrices/SparseMatrix.cpp)
+
+### `singly_linkedlist`
+
+- [singly_linkedlist/LL_Implementation.cpp](singly_linkedlist/LL_Implementation.cpp)
+
+### `singly_linkedlist/questions`
+
+- [singly_linkedlist/questions/LinkedList.h](singly_linkedlist/questions/LinkedList.h)
+- [singly_linkedlist/questions/main.cpp](singly_linkedlist/questions/main.cpp)
+- [singly_linkedlist/questions/Node.h](singly_linkedlist/questions/Node.h)
+
+<!-- END GENERATED CODE INDEX -->
