@@ -1,5 +1,10 @@
 # 🌳 Trie Data Structure (Prefix Tree)
 
+![Trie structure sharing prefixes between words](../assets/trie.svg)
+
+*A trie stores words by sharing paths for common prefixes.*
+
+
 A **Trie** (pronounced "try," derived from **retrieval**) is a tree-like data structure used to store a dynamic set of strings. It is also known as a **Prefix Tree** because the path from the root to any node represents a prefix of one or more words stored in the structure.
 
 ---
@@ -91,5 +96,20 @@ Tries are invaluable for high-speed string and prefix matching in real-world sys
 -   **📚 Dictionaries & Spell Checkers:** Efficiently storing large dictionaries and quickly verifying word existence.  
 -   **🌐 IP Routing Tables:** Used in networking (specifically **Radix Tries**) for efficient **Longest Prefix Match** lookups for routing packets.
 -   **📂 Search Engine Indexing:** Used by search engines to index web pages by keywords for quick retrieval.
--   **📞 Contact/Directory Search:** Enabling fast, prefix-based searching for contacts in phone applications.  
+-   **📞 Contact/Directory Search:** Enabling fast, prefix-based searching for contacts in phone applications.
 
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [main.cpp](main.cpp)
+
+### `questions`
+
+- [questions/prefix.cpp](questions/prefix.cpp)
+- [questions/wordBreak.cpp](questions/wordBreak.cpp)
+
+<!-- END GENERATED CODE INDEX -->
