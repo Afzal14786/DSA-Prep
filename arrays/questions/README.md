@@ -1,5 +1,10 @@
 # Question Based On Arrays  
 
+![Two pointers moving through a sorted array](../../assets/array-two-pointers.svg)
+
+*A common array technique uses sorted order to move two indexes toward a solution.*
+
+
 In this section we'll look into various types of problems which is based on arrays.  
 
 ## Top Question  
@@ -119,4 +124,25 @@ O/P: 4
 ```
 _**[Find The Solution Code](./Kth_LargestElement.cpp)**_
 
-### Three Great Candidates  
+### Three Great Candidates
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [BestBuySell.cpp](BestBuySell.cpp)
+- [Kth_LargestElement.cpp](Kth_LargestElement.cpp)
+- [majority-element.cpp](majority-element.cpp)
+- [pairSum.cpp](pairSum.cpp)
+- [PrintSubArr.cpp](PrintSubArr.cpp)
+- [SearchKey.cpp](SearchKey.cpp)
+- [secondLargestElement.cpp](secondLargestElement.cpp)
+- [SetMismatch.cpp](SetMismatch.cpp)
+- [SubArrSum.cpp](SubArrSum.cpp)
+- [thirdLargestElement.cpp](thirdLargestElement.cpp)
+- [TrappingWater.cpp](TrappingWater.cpp)
+
+<!-- END GENERATED CODE INDEX -->
