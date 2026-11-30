@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Sorting rearranges values into order</title>
+<desc id="desc">Example pass: compare values and move smaller elements left until the sequence is ordered.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Sorting rearranges values into order</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Example pass: compare values and move smaller elements left until the sequence is ordered.</text>
+<rect x="150" y="90" width="56" height="136" rx="6" fill="#dce9f2" stroke="#316b9a" stroke-width="1"/>
+<text x="178" y="83" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="14" font-weight="700">8</text>
+<rect x="222" y="175" width="56" height="51" rx="6" fill="#dce9f2" stroke="#316b9a" stroke-width="1"/>
+<text x="250" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="14" font-weight="700">3</text>
+<rect x="294" y="107" width="56" height="119" rx="6" fill="#dce9f2" stroke="#316b9a" stroke-width="1"/>
+<text x="322" y="100" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="14" font-weight="700">7</text>
+<rect x="366" y="209" width="56" height="17" rx="6" fill="#dce9f2" stroke="#316b9a" stroke-width="1"/>
+<text x="394" y="202" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="14" font-weight="700">1</text>
+<rect x="438" y="124" width="56" height="102" rx="6" fill="#dce9f2" stroke="#316b9a" stroke-width="1"/>
+<text x="466" y="117" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="14" font-weight="700">6</text>
+<line x1="565" y1="170" x2="635" y2="170" stroke="#36a99a" stroke-width="4" stroke-linecap="round"/>
+<polygon points="635,170 626.5,175.2 626.5,164.8" fill="#36a99a"/>
+<rect x="680" y="209" width="38" height="17" rx="5" fill="#d9f2ed" stroke="#36a99a" stroke-width="1"/>
+<text x="699" y="202" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">1</text>
+<rect x="726" y="175" width="38" height="51" rx="5" fill="#d9f2ed" stroke="#36a99a" stroke-width="1"/>
+<text x="745" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">3</text>
+<rect x="772" y="124" width="38" height="102" rx="5" fill="#d9f2ed" stroke="#36a99a" stroke-width="1"/>
+<text x="791" y="117" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">6</text>
+<rect x="818" y="107" width="38" height="119" rx="5" fill="#d9f2ed" stroke="#36a99a" stroke-width="1"/>
+<text x="837" y="100" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">7</text>
+<rect x="864" y="90" width="38" height="136" rx="5" fill="#d9f2ed" stroke="#36a99a" stroke-width="1"/>
+<text x="883" y="83" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">8</text>
+<text x="300" y="267" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="700">input</text>
+<text x="785" y="267" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="700">sorted output</text>
+</svg>
