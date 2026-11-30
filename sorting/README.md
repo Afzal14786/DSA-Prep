@@ -1,5 +1,10 @@
 # Sorting Techniques  
 
+![Unsorted values transformed into sorted order](../assets/sorting.svg)
+
+*Sorting algorithms arrange values according to an ordering rule.*
+
+
 **There are many types of sorting techniques. Here is some of the famous**`Sorting Algorithms`  
 
 _From_ `Bubble Sort` _till_ `Shell Sort` _all are comparision based algorithm._  
@@ -112,3 +117,23 @@ void MergeSort(int nums[], int start, int end) {
 }
 ```
 
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### `question`
+
+- [question/BubbleSort.cpp](question/BubbleSort.cpp)
+- [question/BucketSort.cpp — empty file](question/BucketSort.cpp)
+- [question/CountSort.cpp — empty file](question/CountSort.cpp)
+- [question/HeapSort.cpp — empty file](question/HeapSort.cpp)
+- [question/InsertionSort.cpp — empty file](question/InsertionSort.cpp)
+- [question/MergeSort.cpp](question/MergeSort.cpp)
+- [question/QuickSort.cpp](question/QuickSort.cpp)
+- [question/RadixSort.cpp — empty file](question/RadixSort.cpp)
+- [question/SelectionSort.cpp](question/SelectionSort.cpp)
+- [question/ShellSort.cpp — empty file](question/ShellSort.cpp)
+- [question/TreeSort.cpp — empty file](question/TreeSort.cpp)
+
+<!-- END GENERATED CODE INDEX -->
