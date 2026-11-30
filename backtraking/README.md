@@ -26,7 +26,7 @@ _In N-Queen problem we have **N * N** matrix and we have **N** queens, so we hav
 
 _Queen can move **column-wise (Same Column)**, **row-wise (Same Row)**, **diagonal** or **cross-diagoonal.**_  
 
-!["N-Queen Board"](https://media.geeksforgeeks.org/wp-content/uploads/20230814111654/Solution-Of-4-Queen-Problem-300.png)
+![N-Queens board and backtracking decision branches](../assets/backtracking.svg)
 
 **In this image, there is 4 Queens and the dimention of the chess-board [Matrix] is also 4 x 4.**  
 
@@ -34,7 +34,7 @@ _Queen can move **column-wise (Same Column)**, **row-wise (Same Row)**, **diagon
 
 **Here is the another image, how actually the Queens are placed and how it make a stack trace.**  
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20230814111826/Backtracking.png)  
+![Recursive calls explore a search tree](../assets/recursion-tree.svg)
 
 **For more information about _Backtracking_, you can also refer some of links which is mention below.**  
 
@@ -337,12 +337,12 @@ _Our task is to find all the possible path to reach the destination_
 **Here is a maze that shows how the rat moves**  
 **The maze is size of 4 * 4**
 
-![A rat in a maz problem](https://www.geeksforgeeks.org/wp-content/uploads/ratinmaze_filled11.png)  
+
 _The **gray cells** display that rat cannot moves in that cells and the **white cells** display that rat can move into that_   
 
 **Here is the solution path for rat**  
 
-![solution paths for rat](https://www.geeksforgeeks.org/wp-content/uploads/ratinmaze_filled_path1.png)  
+![A valid route through a maze](../assets/maze-search.svg)
 **_output for this maze is: DRDDRR_**  
 
 **_Solution Code_**  
@@ -506,7 +506,7 @@ void printGrid(vector<vector<int>> &grid) {
 ___Here is the code snap for solution___  
 **Checking validation :**  
 
-<!-- ![Sudoku Valid Function](/assets/sudoku_valid_function.png)   -->
+<!-- ![Sudoku Valid Function](../assets/sudoku_valid_function.png)   -->
 <img src="../assets/Sudoku_Solver_Function.png" alt="sudoku isValid function" width="500" height = "550"/>
 
 ___SudokuSolver Function___  
@@ -535,4 +535,21 @@ _Wrost Case Time Complexity Is_ $9 ^{n^2}$ or $n^{n^2}$
 
 ## 6. Find Subsets  
 
-## 7. KNight Problem  
+## 7. KNight Problem
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### `questions`
+
+- [questions/FindSubSet.cpp](questions/FindSubSet.cpp)
+- [questions/GridWays.cpp](questions/GridWays.cpp)
+- [questions/NKnight.cpp — empty file](questions/NKnight.cpp)
+- [questions/NQueen.cpp](questions/NQueen.cpp)
+- [questions/Permutation.cpp](questions/Permutation.cpp)
+- [questions/RatInAMaze.cpp](questions/RatInAMaze.cpp)
+- [questions/Sudoku.cpp](questions/Sudoku.cpp)
+
+<!-- END GENERATED CODE INDEX -->
