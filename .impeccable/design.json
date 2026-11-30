@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T10:00:00Z",
+  "title": "Design System: DSA Archive",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Archive Blue",
+        "tonalRamp": ["#164273", "#174B86", "#205EA8", "#3C79BF", "#6091CA", "#8BBAF1", "#B3D2FA", "#EAF2FC"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "tonalRamp": ["#172334", "#34445A", "#4D5C70", "#8390A2", "#BEC9D8", "#DFE5EE", "#F2F5FA", "#FFFFFF"]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "tonalRamp": ["#10151E", "#141B26", "#1D2735", "#293545", "#45546A", "#7C8CA3", "#BAC5D3", "#EDF2F9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {"displayName": "Inter Display", "purpose": "Landing and section headlines."},
+      "body": {"displayName": "Inter Reading", "purpose": "Topic explanations and problem notes."},
+      "code": {"displayName": "JetBrains Mono", "purpose": "C++ code, file paths, and complexity values."}
+    },
+    "materials": [
+      {"name": "navigation-glass", "value": "rgb(255 255 255 / 67%) + blur(22px)", "purpose": "Separate sticky navigation from scrolling content."},
+      {"name": "workspace-glass", "value": "rgb(255 255 255 / 90%) + blur(24px)", "purpose": "Contain the active solution list and source reader."}
+    ],
+    "shadows": [
+      {"name": "panel", "value": "0 22px 60px rgb(25 46 74 / 9%), 0 2px 7px rgb(25 46 74 / 4%)", "purpose": "Give the solution workspace measured separation from the page."}
+    ],
+    "breakpoints": [
+      {"name": "hero-stack", "value": "980px"},
+      {"name": "solution-browser-stack", "value": "700px"},
+      {"name": "mobile", "value": "650px"}
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The primary route into the solution archive.",
+      "html": "<a class=\"ds-primary\" href=\"/explore\">Browse solutions</a>",
+      "css": ".ds-primary { display: inline-flex; align-items: center; min-height: 50px; padding: 0 19px; border-radius: 12px; background: #205EA8; color: #fff; font: 620 0.94rem Inter, sans-serif; }"
+    },
+    {
+      "name": "Secondary Action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A quieter route to topic guides.",
+      "html": "<a class=\"ds-secondary\" href=\"/learn/archive-overview\">Explore topic guides</a>",
+      "css": ".ds-secondary { display: inline-flex; align-items: center; min-height: 50px; padding: 0 19px; border: 1px solid rgb(148 164 186 / 38%); border-radius: 12px; background: rgb(255 255 255 / 67%); color: #172334; font: 620 0.94rem Inter, sans-serif; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Search the problem and source archive.",
+      "html": "<label class=\"ds-search\"><span class=\"visually-hidden\">Search solutions</span><input placeholder=\"Search problems or files\" /></label>",
+      "css": ".ds-search { display: flex; align-items: center; min-height: 46px; padding: 0 12px; border: 1px solid #BEC9D8; border-radius: 10px; background: #fff; color: #172334; }"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "description": "Sticky translucent navigation for topics, solutions, search, and repository source.",
+      "html": "<nav class=\"ds-nav\"><strong>DSA Archive</strong><a href=\"/learn/archive-overview\">Topics</a><a href=\"/explore\">Solutions</a><a href=\"/search\">Search</a></nav>",
+      "css": ".ds-nav { position: sticky; top: 0; display: flex; align-items: center; gap: 24px; padding: 14px 18px; border-bottom: 1px solid rgb(148 164 186 / 38%); background: rgb(255 255 255 / 67%); backdrop-filter: blur(22px) saturate(150%); font: 550 0.89rem Inter, sans-serif; }"
+    },
+    {
+      "name": "Approach Branch Diagram",
+      "kind": "custom",
+      "description": "Shows one Two Sum problem branching into approaches with different complexity costs.",
+      "html": "<section class=\"ds-branch\"><strong>One problem, three approaches</strong><span>Check every pair · O(n²)</span><span>Sort, then scan · O(n log n)</span><span>Track complements · O(n)</span></section>",
+      "css": ".ds-branch { padding: 24px; border: 1px solid rgb(148 164 186 / 38%); border-radius: 24px; background: rgb(255 255 255 / 90%); backdrop-filter: blur(24px) saturate(145%); box-shadow: 0 22px 60px rgb(25 46 74 / 9%); }"
+    },
+    {
+      "name": "Profile Link",
+      "kind": "link",
+      "description": "Footer profile destinations pair recognizable brand SVGs with their names.",
+      "html": "<a class=\"ds-profile\" href=\"https://github.com/Afzal14786\"><svg aria-hidden=\"true\"><!-- brand path --></svg><span>GitHub</span></a>",
+      "css": ".ds-profile { display: inline-flex; align-items: center; gap: 9px; min-height: 50px; padding: 0 10px; border: 1px solid rgb(148 164 186 / 38%); border-radius: 14px; background: rgb(255 255 255 / 90%); color: #172334; text-decoration: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Approach Archive",
+    "overview": "The site presents problem solving as a set of connected choices. A problem branches into approaches; each path carries an idea, a cost, and a trade-off. The interface takes a restrained macOS material cue through translucent navigation and working panels, clear borders, soft depth, familiar Inter typography, and quiet blue. Reading surfaces remain crisp and high contrast. One authored branch animation makes the defining mechanism visible.",
+    "keyCharacteristics": [
+      "Inter leads reading; JetBrains Mono is reserved for code, paths, and complexity.",
+      "Glass separates navigation and working surfaces from content beneath them.",
+      "The DSA mark and recognizable profile SVGs provide a consistent identity.",
+      "The original README and C++ sources stay directly reachable."
+    ],
+    "rules": [
+      {"name": "Purposeful Glass", "body": "Use blur only to distinguish the navigation or interactive workspace from content beneath it. Keep an opaque fallback and a visible border.", "section": "materials"},
+      {"name": "One Authored Motion", "body": "Animate the branch diagram once, keep its final content visible by default, and show the complete static diagram for reduced-motion users.", "section": "motion"}
+    ],
+    "dos": [
+      "Do keep body text at readable contrast and a 65–75 character measure.",
+      "Do align pages to a shared content frame and keep topic navigation scan-friendly.",
+      "Do give search, loading, error, empty, selected, and copy states clear labels.",
+      "Do make long code and math scroll horizontally instead of breaking page layout."
+    ],
+    "donts": [
+      "Don't use decorative blur, low-contrast glass, fuzzy halos, or neon glow.",
+      "Don't use irrelevant illustrations, inconsistent brand marks, or emoji as icons.",
+      "Don't turn the page into repeated same-size cards or gradient text.",
+      "Don't remove or silently rewrite README explanations or C++ approaches."
+    ]
+  }
+}
