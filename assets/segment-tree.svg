@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Segment tree: summaries for ranges</title>
+<desc id="desc">Each parent stores a summary of its children; a query combines only the nodes that cover the requested range.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Segment tree: summaries for ranges</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Each parent stores a summary of its children; a query combines only the nodes that cover the requested range.</text>
+<rect x="428" y="85" width="104" height="36" rx="16" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="480" y="108" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">[0,7]</text>
+<rect x="248" y="159" width="104" height="36" rx="16" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="300" y="182" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">[0,3]</text>
+<rect x="608" y="159" width="104" height="36" rx="16" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="660" y="182" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">[4,7]</text>
+<rect x="158" y="232" width="104" height="36" rx="16" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="210" y="255" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">[0,1]</text>
+<rect x="338" y="232" width="104" height="36" rx="16" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="390" y="255" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">[2,3]</text>
+<rect x="518" y="232" width="104" height="36" rx="16" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="570" y="255" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">[4,5]</text>
+<rect x="698" y="232" width="104" height="36" rx="16" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="750" y="255" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="700">[6,7]</text>
+<line x1="480" y1="122" x2="300" y2="158" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="480" y1="122" x2="660" y2="158" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="300" y1="195" x2="210" y2="232" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="300" y1="195" x2="390" y2="232" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="195" x2="570" y2="232" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="195" x2="750" y2="232" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<rect x="326" y="284" width="308" height="28" rx="14" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="480" y="303" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="13" font-weight="700">query [2,5] combines two covered nodes</text>
+</svg>
