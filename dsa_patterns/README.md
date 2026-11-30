@@ -1,4 +1,9 @@
 # DSA Patterns  
+
+![Opposing and fast-slow pointer patterns](../assets/pointer-patterns.svg)
+
+*Two common pointer arrangements for arrays, linked lists, and sequences.*
+
 This folder will contain all the important DSA patterns with practice question and their solution using `C++` . 
 
 ### Table of contents  
@@ -373,3 +378,10 @@ while (fast != nullptr && fast->next != nullptr) {
         }
     };
     ```
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+No C++ source or header files are stored directly in this guide’s section. See its linked topic guides for implementations.
+
+<!-- END GENERATED CODE INDEX -->
