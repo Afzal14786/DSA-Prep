@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Queue order: first in, first out</title>
+<desc id="desc">Enqueue at the rear; dequeue from the front.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Queue order: first in, first out</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Enqueue at the rear; dequeue from the front.</text>
+<rect x="250" y="131" width="84" height="68" rx="10" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="2"/>
+<text x="292" y="173" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">A</text>
+<rect x="350" y="131" width="84" height="68" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="392" y="173" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">B</text>
+<rect x="450" y="131" width="84" height="68" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="492" y="173" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">C</text>
+<rect x="550" y="131" width="84" height="68" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="2"/>
+<text x="592" y="173" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">D</text>
+<line x1="145" y1="165" x2="225" y2="165" stroke="#36a99a" stroke-width="4" stroke-linecap="round"/>
+<polygon points="225,165 216.5,170.2 216.5,159.8" fill="#36a99a"/>
+<text x="184" y="125" text-anchor="middle" fill="#36a99a" font-family="Arial,sans-serif" font-size="13" font-weight="700">dequeue</text>
+<line x1="675" y1="235" x2="740" y2="235" stroke="#316b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="740,235 731.5,240.2 731.5,229.8" fill="#316b9a"/>
+<rect x="755" y="201" width="82" height="68" rx="10" fill="#fff0cf" stroke="#f0b84b" stroke-width="2"/>
+<text x="796" y="243" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">E</text>
+<text x="794" y="288" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="13" font-weight="700">enqueue</text>
+<text x="450" y="270" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="700">front</text>
+<text x="650" y="270" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="700">rear</text>
+</svg>
