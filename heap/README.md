@@ -31,4 +31,22 @@ Heap is a complete binary tree and if the elements are represented in an array t
 
 ![max heap & min heap](../assets/max_heap&min_heap.png)
 
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
 
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [heapsort.cpp](heapsort.cpp)
+- [main.cpp](main.cpp)
+
+### `PQ`
+
+- [PQ/connectNRopes.cpp](PQ/connectNRopes.cpp)
+- [PQ/main.cpp](PQ/main.cpp)
+- [PQ/NearbyCar.cpp](PQ/NearbyCar.cpp)
+- [PQ/slidingWindow.cpp](PQ/slidingWindow.cpp)
+- [PQ/weekestSoldier.cpp](PQ/weekestSoldier.cpp)
+
+<!-- END GENERATED CODE INDEX -->
