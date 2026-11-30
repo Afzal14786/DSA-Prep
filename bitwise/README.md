@@ -1,5 +1,10 @@
 # Bitwise Operations  
 
+![Bit positions and a bit mask](../assets/bitwise.svg)
+
+*Bit masks target an individual position in an integer.*
+
+
 Bitwise operations are fundamental low-level operations that directly manipulate individual bits (binary digits) within an integer number. Understanding bitwise operations is crucial for optimizing code, working with flags, manipulating data at the lowest level, and solving certain algorithmic problems efficiently.  
 
 ****
@@ -98,5 +103,42 @@ You'll find bitwise operations applied in:
 
 * **Game Development:** For various low-level optimizations and state management.
 
-### Problems And Solutions  
+### Problems And Solutions
 
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [countSetBit.cpp](countSetBit.cpp)
+- [fastExpo.cpp](fastExpo.cpp)
+- [main.cpp](main.cpp)
+- [oddEven.cpp](oddEven.cpp)
+- [operators.cpp](operators.cpp)
+
+### `question`
+
+- [question/clear_ith_bit.cpp](question/clear_ith_bit.cpp)
+- [question/count_setbit.cpp](question/count_setbit.cpp)
+- [question/counting-bit.cpp](question/counting-bit.cpp)
+- [question/divide_two_integers.cpp](question/divide_two_integers.cpp)
+- [question/find-the-original-array-of-prefix-xor.cpp](question/find-the-original-array-of-prefix-xor.cpp)
+- [question/ith_bitset_or_not.cpp](question/ith_bitset_or_not.cpp)
+- [question/maximum-xor-product.cpp](question/maximum-xor-product.cpp)
+- [question/minimum-flips-to-make-a-or-b-equal-to-c.cpp](question/minimum-flips-to-make-a-or-b-equal-to-c.cpp)
+- [question/minimum_bits_flips.cpp](question/minimum_bits_flips.cpp)
+- [question/number_is_power_of_2.cpp](question/number_is_power_of_2.cpp)
+- [question/power-of-two.cpp](question/power-of-two.cpp)
+- [question/power_set.cpp](question/power_set.cpp)
+- [question/remove_last_setbit.cpp](question/remove_last_setbit.cpp)
+- [question/reverse-bits.cpp](question/reverse-bits.cpp)
+- [question/set_ith_bit.cpp](question/set_ith_bit.cpp)
+- [question/single_number_i.cpp](question/single_number_i.cpp)
+- [question/single_number_ii.cpp](question/single_number_ii.cpp)
+- [question/single_number_iii.cpp](question/single_number_iii.cpp)
+- [question/sort-integers-by-the-number-of-1-bits.cpp](question/sort-integers-by-the-number-of-1-bits.cpp)
+- [question/toggle_ith_bit.cpp](question/toggle_ith_bit.cpp)
+
+<!-- END GENERATED CODE INDEX -->
