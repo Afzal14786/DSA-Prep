@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">A dated problem-solving archive</title>
+<desc id="desc">Browse a month, open a daily challenge, and compare the approaches saved in its C++ file.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">A dated problem-solving archive</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Browse a month, open a daily challenge, and compare the approaches saved in its C++ file.</text>
+<rect x="90" y="94" width="300" height="190" rx="18" fill="#ffffff" stroke="#c8d7e1" stroke-width="2"/>
+<rect x="90" y="94" width="300" height="42" rx="18" fill="#13283f" stroke="#13283f" stroke-width="2"/>
+<text x="240" y="122" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">MONTHLY PRACTICE</text>
+<rect x="125" y="164" width="28" height="26" rx="6" fill="#36a99a" stroke="#36a99a" stroke-width="1"/>
+<text x="139" y="182" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="600">1</text>
+<rect x="164" y="164" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="178" y="182" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">2</text>
+<rect x="203" y="164" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="217" y="182" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">3</text>
+<rect x="242" y="164" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="256" y="182" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">4</text>
+<rect x="281" y="164" width="28" height="26" rx="6" fill="#36a99a" stroke="#36a99a" stroke-width="1"/>
+<text x="295" y="182" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="600">5</text>
+<rect x="320" y="164" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="334" y="182" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">6</text>
+<rect x="359" y="164" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="373" y="182" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">7</text>
+<rect x="125" y="198" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="139" y="216" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">8</text>
+<rect x="164" y="198" width="28" height="26" rx="6" fill="#36a99a" stroke="#36a99a" stroke-width="1"/>
+<text x="178" y="216" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="600">9</text>
+<rect x="203" y="198" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="217" y="216" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">10</text>
+<rect x="242" y="198" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="256" y="216" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">11</text>
+<rect x="281" y="198" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="295" y="216" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">12</text>
+<rect x="320" y="198" width="28" height="26" rx="6" fill="#36a99a" stroke="#36a99a" stroke-width="1"/>
+<text x="334" y="216" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="600">13</text>
+<rect x="359" y="198" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="373" y="216" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">14</text>
+<rect x="125" y="232" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="139" y="250" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">15</text>
+<rect x="164" y="232" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="178" y="250" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">16</text>
+<rect x="203" y="232" width="28" height="26" rx="6" fill="#36a99a" stroke="#36a99a" stroke-width="1"/>
+<text x="217" y="250" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="600">17</text>
+<rect x="242" y="232" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="256" y="250" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">18</text>
+<rect x="281" y="232" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="295" y="250" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">19</text>
+<rect x="320" y="232" width="28" height="26" rx="6" fill="#eaf2f6" stroke="#eaf2f6" stroke-width="1"/>
+<text x="334" y="250" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="11" font-weight="600">20</text>
+<rect x="359" y="232" width="28" height="26" rx="6" fill="#36a99a" stroke="#36a99a" stroke-width="1"/>
+<text x="373" y="250" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="600">21</text>
+<line x1="430" y1="190" x2="560" y2="190" stroke="#316b9a" stroke-width="4" stroke-linecap="round"/>
+<polygon points="560,190 551.5,195.2 551.5,184.8" fill="#316b9a"/>
+<rect x="610" y="105" width="250" height="160" rx="18" fill="#13283f" stroke="#13283f" stroke-width="2"/>
+<text x="735" y="141" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="22" font-weight="700">dayN.cpp</text>
+<text x="735" y="180" text-anchor="middle" fill="#c5d6e4" font-family="Arial,sans-serif" font-size="14" font-weight="400">problem statement</text>
+<text x="735" y="205" text-anchor="middle" fill="#8de0d0" font-family="Arial,sans-serif" font-size="13" font-weight="400">approach A  ·  approach B</text>
+<text x="735" y="237" text-anchor="middle" fill="#c5d6e4" font-family="Arial,sans-serif" font-size="13" font-weight="400">C++ solution notes</text>
+</svg>
