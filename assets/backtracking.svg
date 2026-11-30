@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Backtracking explores choices and undoes failed paths</title>
+<desc id="desc">N-Queens example: place one queen per row; reject a branch when a queen is attacked.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Backtracking explores choices and undoes failed paths</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">N-Queens example: place one queen per row; reject a branch when a queen is attacked.</text>
+<rect x="60" y="106" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="116" y="106" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="172" y="106" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="228" y="106" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="60" y="154" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="116" y="154" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="172" y="154" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="228" y="154" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="60" y="202" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="116" y="202" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="172" y="202" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="228" y="202" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="60" y="250" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="116" y="250" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="172" y="250" width="56" height="48" rx="0" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<rect x="228" y="250" width="56" height="48" rx="0" fill="#e1edf4" stroke="#c8d7e1" stroke-width="1"/>
+<text x="144" y="137" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="24" font-weight="700">♛</text>
+<text x="256" y="185" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="24" font-weight="700">♛</text>
+<text x="88" y="233" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="24" font-weight="700">♛</text>
+<text x="200" y="281" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="24" font-weight="700">♛</text>
+<text x="170" y="315" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">4 × 4 board</text>
+<line x1="500" y1="140" x2="410" y2="186" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="500" y1="140" x2="530" y2="186" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="500" y1="140" x2="650" y2="186" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="410" y1="220" x2="380" y2="260" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="530" y1="220" x2="530" y2="260" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="650" y1="220" x2="680" y2="260" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<rect x="447" y="105" width="106" height="40" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="500" y="130" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="600">row 0</text>
+<rect x="357" y="185" width="106" height="40" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="410" y="210" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="600">try col 0</text>
+<rect x="477" y="185" width="106" height="40" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="530" y="210" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="600">try col 1</text>
+<rect x="597" y="185" width="106" height="40" rx="10" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="650" y="210" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="600">try col 2</text>
+<rect x="327" y="260" width="106" height="40" rx="10" fill="#fff0ed" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="380" y="285" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="600">conflict</text>
+<rect x="477" y="260" width="106" height="40" rx="10" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="530" y="285" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="600">recurse</text>
+<rect x="627" y="260" width="106" height="40" rx="10" fill="#fff0ed" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="680" y="285" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="13" font-weight="600">conflict</text>
+<text x="820" y="158" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="13" font-weight="700">choose</text>
+<text x="820" y="182" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="20" font-weight="700">↓</text>
+<text x="820" y="220" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="13" font-weight="700">check</text>
+<text x="820" y="244" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="20" font-weight="700">↓</text>
+<text x="820" y="282" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="13" font-weight="700">recurse / undo</text>
+</svg>
