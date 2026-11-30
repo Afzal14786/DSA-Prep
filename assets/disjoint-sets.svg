@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Disjoint sets track connected components</title>
+<desc id="desc">Union joins components; find follows parent links to identify a component representative.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Disjoint sets track connected components</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Union joins components; find follows parent links to identify a component representative.</text>
+<rect x="146" y="112" width="88" height="48" rx="24" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="2"/>
+<text x="190" y="142" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="17" font-weight="700">A</text>
+<rect x="386" y="112" width="88" height="48" rx="24" fill="#e8f0fb" stroke="#c8d7e1" stroke-width="2"/>
+<text x="430" y="142" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="17" font-weight="700">B</text>
+<rect x="656" y="112" width="88" height="48" rx="24" fill="#fff0cf" stroke="#c8d7e1" stroke-width="2"/>
+<text x="700" y="142" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="17" font-weight="700">C</text>
+<rect x="92" y="222" width="66" height="42" rx="21" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="2"/>
+<text x="125" y="249" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">A</text>
+<rect x="212" y="222" width="66" height="42" rx="21" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="2"/>
+<text x="245" y="249" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">A</text>
+<rect x="332" y="222" width="66" height="42" rx="21" fill="#e8f0fb" stroke="#c8d7e1" stroke-width="2"/>
+<text x="365" y="249" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">B</text>
+<rect x="452" y="222" width="66" height="42" rx="21" fill="#e8f0fb" stroke="#c8d7e1" stroke-width="2"/>
+<text x="485" y="249" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">B</text>
+<rect x="572" y="222" width="66" height="42" rx="21" fill="#fff0cf" stroke="#c8d7e1" stroke-width="2"/>
+<text x="605" y="249" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">C</text>
+<rect x="692" y="222" width="66" height="42" rx="21" fill="#fff0cf" stroke="#c8d7e1" stroke-width="2"/>
+<text x="725" y="249" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">C</text>
+<line x1="190" y1="163" x2="125" y2="215" stroke="#36a99a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="125,215 128.4,205.6 134.9,213.8" fill="#36a99a"/>
+<line x1="190" y1="163" x2="245" y2="215" stroke="#36a99a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="245,215 235.2,212.9 242.4,205.3" fill="#36a99a"/>
+<line x1="430" y1="163" x2="365" y2="215" stroke="#316b9a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="365,215 368.4,205.6 374.9,213.8" fill="#316b9a"/>
+<line x1="430" y1="163" x2="485" y2="215" stroke="#316b9a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="485,215 475.2,212.9 482.4,205.3" fill="#316b9a"/>
+<line x1="700" y1="163" x2="605" y2="215" stroke="#f0b84b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="605,215 610.0,206.3 615.0,215.5" fill="#f0b84b"/>
+<line x1="700" y1="163" x2="725" y2="215" stroke="#f0b84b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="725,215 716.6,209.6 726.0,205.1" fill="#f0b84b"/>
+<text x="480" y="302" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="15" font-weight="400">find(x) → root     ·     union(rootA, rootB) → merge components</text>
+</svg>
