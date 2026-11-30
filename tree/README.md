@@ -57,7 +57,7 @@ A **tree** is a collection of `nodes` and `edges` and one of the node is selecte
 
 12   ***forest*** : **The collection of sub-trees are nothing but a forest.**  
 
-### [Binary Tree](./BinaryTree/binarytree.h)
+### [Binary Tree](./binary_tree/binarytree.h)
 _A tree where every node can have either `0`, `1` or at most `2` children nodes_ .  
 
 ![Binary Tree](../assets/binary_trees.png)
@@ -192,7 +192,7 @@ _We can represent the binary tree using `arrays` and `linked`_ . But most often 
 
 ### Linked Representation  
 
-In linked representation, every [node](./BinaryTree/Node.h) consist of three things, 
+In linked representation, every [node](./binary_tree/Node.h) consist of three things,
 -   **data**
 -   **pointer to leftChild**
 -   **pointer to rightChild**  
@@ -208,7 +208,7 @@ class Node {
 **_note_** : if there are `N` nodes, then there will be `N+1` null pointers.   
 
 _refer the following link for binarytree implementation with some important functions_  
-[Here is representation of binary tree](./BinaryTree/binarytree.h)  
+[Here is representation of binary tree](./binary_tree/binarytree.h)
 
 ## Full Binary Tree v/s Complete Binary Tree  
 
@@ -425,3 +425,79 @@ void iterative_postOrder(Node *current) {
 **More about other trees** 
 -   **[Binary Search Tree (BST)](./BST/README.md)**
 -   **[AVL Trees](./AVL/README.md)**
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [tree.cpp](tree.cpp)
+
+### `binary_tree`
+
+- [binary_tree/binarytree.h](binary_tree/binarytree.h)
+- [binary_tree/main.cpp](binary_tree/main.cpp)
+- [binary_tree/Node.h](binary_tree/Node.h)
+
+### `binary_tree/traversal`
+
+- [binary_tree/traversal/main.cpp](binary_tree/traversal/main.cpp)
+- [binary_tree/traversal/node.h](binary_tree/traversal/node.h)
+- [binary_tree/traversal/travel_tree.h](binary_tree/traversal/travel_tree.h)
+
+### `binary_tree/traversal/iterative`
+
+- [binary_tree/traversal/iterative/main.cpp](binary_tree/traversal/iterative/main.cpp)
+
+### `binary_tree/traversal/questions`
+
+- [binary_tree/traversal/questions/balanced-binary-tree.cpp](binary_tree/traversal/questions/balanced-binary-tree.cpp)
+- [binary_tree/traversal/questions/binary-search-tree-to-greater-sum-tree.cpp](binary_tree/traversal/questions/binary-search-tree-to-greater-sum-tree.cpp)
+- [binary_tree/traversal/questions/binary-tree-diameter.cpp](binary_tree/traversal/questions/binary-tree-diameter.cpp)
+- [binary_tree/traversal/questions/binary-tree-level-order-traversal-ii.cpp](binary_tree/traversal/questions/binary-tree-level-order-traversal-ii.cpp)
+- [binary_tree/traversal/questions/binary-tree-maximum-path-sum.cpp](binary_tree/traversal/questions/binary-tree-maximum-path-sum.cpp)
+- [binary_tree/traversal/questions/binary-tree-paths.cpp](binary_tree/traversal/questions/binary-tree-paths.cpp)
+- [binary_tree/traversal/questions/binary-tree-zigzag-level-order-traversal.cpp](binary_tree/traversal/questions/binary-tree-zigzag-level-order-traversal.cpp)
+- [binary_tree/traversal/questions/bottom-view-of-binary-tree.cpp](binary_tree/traversal/questions/bottom-view-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/boundary-traversal-of-binary-tree.cpp](binary_tree/traversal/questions/boundary-traversal-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/construct-binary-tree-from-inorder-and-postorder-traversal.cpp](binary_tree/traversal/questions/construct-binary-tree-from-inorder-and-postorder-traversal.cpp)
+- [binary_tree/traversal/questions/construct-binary-tree-from-preorder-and-inorder-traversal.cpp](binary_tree/traversal/questions/construct-binary-tree-from-preorder-and-inorder-traversal.cpp)
+- [binary_tree/traversal/questions/count-complete-tree-nodes.cpp](binary_tree/traversal/questions/count-complete-tree-nodes.cpp)
+- [binary_tree/traversal/questions/depth-of-binary-tree.cpp](binary_tree/traversal/questions/depth-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/diameter-of-binary-tree.cpp](binary_tree/traversal/questions/diameter-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/find-bottom-left-tree-value.cpp](binary_tree/traversal/questions/find-bottom-left-tree-value.cpp)
+- [binary_tree/traversal/questions/flatten-binary-tree-to-linked-list.cpp](binary_tree/traversal/questions/flatten-binary-tree-to-linked-list.cpp)
+- [binary_tree/traversal/questions/getPath.cpp](binary_tree/traversal/questions/getPath.cpp)
+- [binary_tree/traversal/questions/inorder.cpp](binary_tree/traversal/questions/inorder.cpp)
+- [binary_tree/traversal/questions/left-view-of-binary-tree.cpp](binary_tree/traversal/questions/left-view-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/levelorder.cpp](binary_tree/traversal/questions/levelorder.cpp)
+- [binary_tree/traversal/questions/lowest-common-ancestor-of-a-binary-tree.cpp](binary_tree/traversal/questions/lowest-common-ancestor-of-a-binary-tree.cpp)
+- [binary_tree/traversal/questions/maximum-level-sum-of-a-binary-tree.cpp](binary_tree/traversal/questions/maximum-level-sum-of-a-binary-tree.cpp)
+- [binary_tree/traversal/questions/maximum-width-of-binary-tree.cpp](binary_tree/traversal/questions/maximum-width-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/merge-two-binary-trees.cpp](binary_tree/traversal/questions/merge-two-binary-trees.cpp)
+- [binary_tree/traversal/questions/minimum-distance-between-bst-nodes.cpp](binary_tree/traversal/questions/minimum-distance-between-bst-nodes.cpp)
+- [binary_tree/traversal/questions/path-sum-ii.cpp](binary_tree/traversal/questions/path-sum-ii.cpp)
+- [binary_tree/traversal/questions/path-sum.cpp](binary_tree/traversal/questions/path-sum.cpp)
+- [binary_tree/traversal/questions/postorder.cpp](binary_tree/traversal/questions/postorder.cpp)
+- [binary_tree/traversal/questions/preorder.cpp](binary_tree/traversal/questions/preorder.cpp)
+- [binary_tree/traversal/questions/range-sum-of-bst.cpp](binary_tree/traversal/questions/range-sum-of-bst.cpp)
+- [binary_tree/traversal/questions/right-view-of-binary-tree.cpp](binary_tree/traversal/questions/right-view-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/root-to-leaf-paths.cpp](binary_tree/traversal/questions/root-to-leaf-paths.cpp)
+- [binary_tree/traversal/questions/same-tree.cpp](binary_tree/traversal/questions/same-tree.cpp)
+- [binary_tree/traversal/questions/subtree-of-another-tree.cpp](binary_tree/traversal/questions/subtree-of-another-tree.cpp)
+- [binary_tree/traversal/questions/sum-root-to-leaf-numbers.cpp](binary_tree/traversal/questions/sum-root-to-leaf-numbers.cpp)
+- [binary_tree/traversal/questions/symmetric-tree.cpp](binary_tree/traversal/questions/symmetric-tree.cpp)
+- [binary_tree/traversal/questions/top-view-of-binary-tree.cpp](binary_tree/traversal/questions/top-view-of-binary-tree.cpp)
+- [binary_tree/traversal/questions/TreeNode.h](binary_tree/traversal/questions/TreeNode.h)
+- [binary_tree/traversal/questions/valid-binary-search-tree.cpp](binary_tree/traversal/questions/valid-binary-search-tree.cpp)
+- [binary_tree/traversal/questions/vertical-order-traversal-of-a-binary-tree.cpp](binary_tree/traversal/questions/vertical-order-traversal-of-a-binary-tree.cpp)
+
+### `binary_tree/traversal/recursive`
+
+- [binary_tree/traversal/recursive/inorder.h](binary_tree/traversal/recursive/inorder.h)
+- [binary_tree/traversal/recursive/postorder.h](binary_tree/traversal/recursive/postorder.h)
+- [binary_tree/traversal/recursive/preorder.h](binary_tree/traversal/recursive/preorder.h)
+
+<!-- END GENERATED CODE INDEX -->
