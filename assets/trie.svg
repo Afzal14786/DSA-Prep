@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">A trie shares common prefixes</title>
+<desc id="desc">Each edge represents a character; a marked node ends a complete word. The words shown are to, tea, ten, and in.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">A trie shares common prefixes</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Each edge represents a character; a marked node ends a complete word. The words shown are to, tea, ten, and in.</text>
+<line x1="480" y1="119" x2="330" y2="156" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="480" y1="119" x2="650" y2="156" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="330" y1="194" x2="250" y2="236" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="330" y1="194" x2="420" y2="236" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="420" y1="274" x2="365" y2="296" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="420" y1="274" x2="475" y2="296" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<line x1="650" y1="194" x2="650" y2="236" stroke="#9fb5c6" stroke-width="2" stroke-linecap="round"/>
+<rect x="456" y="82" width="48" height="36" rx="18" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="480" y="105" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">∅</text>
+<rect x="306" y="157" width="48" height="36" rx="18" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="330" y="180" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">t</text>
+<rect x="626" y="157" width="48" height="36" rx="18" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="650" y="180" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">i</text>
+<rect x="226" y="237" width="48" height="36" rx="18" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="250" y="260" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">o</text>
+<rect x="396" y="237" width="48" height="36" rx="18" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="420" y="260" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">e</text>
+<rect x="626" y="237" width="48" height="36" rx="18" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="650" y="260" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">n</text>
+<rect x="341" y="297" width="48" height="36" rx="18" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="365" y="320" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">a</text>
+<rect x="451" y="297" width="48" height="36" rx="18" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="475" y="320" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="15" font-weight="700">n</text>
+<text x="480" y="309" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">end-of-word markers distinguish a word from its prefix</text>
+</svg>
