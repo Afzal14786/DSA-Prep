@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Two pointers narrow a search range</title>
+<desc id="desc">Sorted input lets the sum tell us which pointer to move.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Two pointers narrow a search range</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Sorted input lets the sum tell us which pointer to move.</text>
+<rect x="126" y="145" width="64" height="54" rx="8" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="158" y="179" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="19" font-weight="700">1</text>
+<rect x="226" y="145" width="64" height="54" rx="8" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="258" y="179" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="19" font-weight="700">3</text>
+<rect x="326" y="145" width="64" height="54" rx="8" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="358" y="179" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="19" font-weight="700">4</text>
+<rect x="426" y="145" width="64" height="54" rx="8" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="458" y="179" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="19" font-weight="700">6</text>
+<rect x="526" y="145" width="64" height="54" rx="8" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="558" y="179" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="19" font-weight="700">8</text>
+<rect x="626" y="145" width="64" height="54" rx="8" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="658" y="179" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="19" font-weight="700">10</text>
+<text x="158" y="233" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="14" font-weight="700">left</text>
+<line x1="158" y1="222" x2="158" y2="201" stroke="#316b9a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="158,201 163.2,209.5 152.8,209.5" fill="#316b9a"/>
+<text x="658" y="233" text-anchor="middle" fill="#d96c5f" font-family="Arial,sans-serif" font-size="14" font-weight="700">right</text>
+<line x1="658" y1="222" x2="658" y2="201" stroke="#d96c5f" stroke-width="2" stroke-linecap="round"/>
+<polygon points="658,201 663.2,209.5 652.8,209.5" fill="#d96c5f"/>
+<text x="438" y="280" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="15" font-weight="400">sum too small → move left     ·     sum too large → move right</text>
+</svg>
