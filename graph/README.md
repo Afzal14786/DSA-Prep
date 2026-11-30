@@ -1,5 +1,10 @@
 # 🌐 Graph Data Structure — Complete Visual Guide
 
+![Graph vertices, edges, and adjacency list](../assets/graph.svg)
+
+*The same graph can be understood visually and stored as neighbor lists.*
+
+
 *A non-linear data structure that models relationships between objects*  
 
 ### 🎯 What is a Graph?
@@ -367,3 +372,63 @@ Vertex 4 → 0 1 3
 
 **⭐ Star this repo if you found it helpful!**  
 *Graphs are everywhere! 🌍 From your social media friends to website links and transportation networks.*
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [allPaths.cpp](allPaths.cpp)
+- [bipartiteGraph.cpp](bipartiteGraph.cpp)
+- [ComponentTraversal.cpp](ComponentTraversal.cpp)
+- [CycleDetection.cpp](CycleDetection.cpp)
+- [implementation.cpp](implementation.cpp)
+- [main.cpp](main.cpp)
+- [topologicalSorting.cpp](topologicalSorting.cpp)
+
+### `algo`
+
+- [algo/dijkstra.cpp](algo/dijkstra.cpp)
+- [algo/kahnsAlgo.cpp](algo/kahnsAlgo.cpp)
+- [algo/PrimsAlgo.cpp](algo/PrimsAlgo.cpp)
+
+### `questions`
+
+- [questions/all-paths-from-src-2-target.cpp](questions/all-paths-from-src-2-target.cpp)
+- [questions/BinaryTreeOrderTraversalII.cpp](questions/BinaryTreeOrderTraversalII.cpp)
+- [questions/BreadthFirstSearch.cpp](questions/BreadthFirstSearch.cpp)
+- [questions/courceSchedule_I.cpp](questions/courceSchedule_I.cpp)
+- [questions/courceSchedule_II.cpp](questions/courceSchedule_II.cpp)
+- [questions/directed-cycle-graph.cpp](questions/directed-cycle-graph.cpp)
+- [questions/genetic-mutation.cpp](questions/genetic-mutation.cpp)
+- [questions/isBipartite.cpp](questions/isBipartite.cpp)
+- [questions/keys-and-rooms.cpp](questions/keys-and-rooms.cpp)
+- [questions/lexicographically-smallest-equivalant-string.cpp](questions/lexicographically-smallest-equivalant-string.cpp)
+- [questions/longest-path-with-different-adj-charcters.cpp](questions/longest-path-with-different-adj-charcters.cpp)
+- [questions/MinCostToAllPoints.cpp](questions/MinCostToAllPoints.cpp)
+- [questions/MinDepthOfBinaryTree.cpp](questions/MinDepthOfBinaryTree.cpp)
+- [questions/minimum-time-to-collect-allapples.cpp](questions/minimum-time-to-collect-allapples.cpp)
+- [questions/nearest-exit-entrance.cpp](questions/nearest-exit-entrance.cpp)
+- [questions/no-of-good-paths.cpp](questions/no-of-good-paths.cpp)
+- [questions/no-of-nodes-in-sub-trees-with-the-same-labels.cpp](questions/no-of-nodes-in-sub-trees-with-the-same-labels.cpp)
+- [questions/PathExists.cpp](questions/PathExists.cpp)
+- [questions/possible-bipartition.cpp](questions/possible-bipartition.cpp)
+- [questions/reorder-routes.cpp](questions/reorder-routes.cpp)
+- [questions/safeStates.cpp](questions/safeStates.cpp)
+- [questions/shortest-path-in-undirected-graph-having-unit-distance.cpp](questions/shortest-path-in-undirected-graph-having-unit-distance.cpp)
+- [questions/stepsKnight.cpp](questions/stepsKnight.cpp)
+- [questions/stone-removed.cpp](questions/stone-removed.cpp)
+- [questions/sum-of-distances-in-tree.cpp](questions/sum-of-distances-in-tree.cpp)
+- [questions/SymmetricTree.cpp](questions/SymmetricTree.cpp)
+- [questions/undirected-cycle-graph.cpp](questions/undirected-cycle-graph.cpp)
+- [questions/ZigZagLevelOrder.cpp](questions/ZigZagLevelOrder.cpp)
+
+### `traversal`
+
+- [traversal/main.cpp](traversal/main.cpp)
+- [traversal/transforming_matrix_into_edgelist.hpp](traversal/transforming_matrix_into_edgelist.hpp)
+- [traversal/traversal.hpp](traversal/traversal.hpp)
+
+<!-- END GENERATED CODE INDEX -->
