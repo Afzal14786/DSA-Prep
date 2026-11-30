@@ -1,5 +1,10 @@
 # Arrays
 
+![Contiguous array values and zero-based indexes](../assets/arrays-index.svg)
+
+*Each element is stored at an index in a contiguous sequence.*
+
+
 Welcome to the **Arrays** section of our DSA repository! This `README.md` file is designed to help you grasp the core concepts of arrays and explore a collection of problems with their implemented solutions.
 
 ---
@@ -35,7 +40,7 @@ If you have an array arr = [10, 20, 30, 40, 50]:
 * `arr[3] ...`
 * `arr[4] is 50`  
 
-You can explore more about 1D arrays and questions based on it on [/Arrays](./1DArray/README.md) folder.  
+You can explore more about 1D arrays and questions based on it on [/Arrays](./1D_array/README.md) folder.
 
 **2. Two-Dimensional (2D) Arrays**  
 A **two-dimensional (2D) array** is an array of arrays. It represents a grid or a table of elements, often visualized as rows and columns. To access an element, you typically need two indices: one for the row and one for the column.  
@@ -68,7 +73,19 @@ An **N-dimensional (ND) array** is a generalization of 1D and 2D arrays. It can 
 ### Other Topics In Arrays  
 * **Vectors (Dynamic Arrays):** In languages like C++ are dynamic arrays that can grow or shrink in size, abstracting away the fixed-size limitation of traditional arrays. You can explore this in the [/Vectors](./Vector/) folder.  
 
-* **Questions:** A dedicated folder for various array-based problems and their solutions to help you practice and solidify your understanding. You can find these in the [/Questions](./Questions/README.md) as well as for 2D arrays you can find in the [/2DArrays](./2DArray/README.md) folder.  
+* **Questions:** A dedicated folder for various array-based problems and their solutions to help you practice and solidify your understanding. You can find these in the [/Questions](./questions/README.md) as well as for 2D arrays you can find in the [/2DArrays](./2D_array/README.md) folder.
 
 
-### [Go Through This Repository For Practicing Various Question Based On Array](./Practice_Arrays/README.md)
+Browse the [array practice questions](./questions/README.md), [1D array material](./1D_array/README.md), and [2D array material](./2D_array/README.md).
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### `Vector`
+
+- [Vector/vector2D.cpp](Vector/vector2D.cpp)
+- [Vector/vector.cpp](Vector/vector.cpp)
+
+<!-- END GENERATED CODE INDEX -->
