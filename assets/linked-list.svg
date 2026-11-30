@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Linked lists connect nodes with pointers</title>
+<desc id="desc">Nodes may live anywhere in memory; each link leads to the next node.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Linked lists connect nodes with pointers</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Nodes may live anywhere in memory; each link leads to the next node.</text>
+<rect x="130" y="128" width="132" height="72" rx="13" fill="#ffffff" stroke="#c8d7e1" stroke-width="2"/>
+<rect x="130" y="128" width="88" height="72" rx="13" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="1"/>
+<text x="174" y="171" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">12</text>
+<text x="240" y="171" text-anchor="middle" fill="#36a99a" font-family="Arial,sans-serif" font-size="21" font-weight="700">→</text>
+<line x1="265" y1="164" x2="348" y2="164" stroke="#316b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="348,164 339.5,169.2 339.5,158.8" fill="#316b9a"/>
+<rect x="360" y="128" width="132" height="72" rx="13" fill="#ffffff" stroke="#c8d7e1" stroke-width="2"/>
+<rect x="360" y="128" width="88" height="72" rx="13" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="1"/>
+<text x="404" y="171" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">7</text>
+<text x="470" y="171" text-anchor="middle" fill="#36a99a" font-family="Arial,sans-serif" font-size="21" font-weight="700">→</text>
+<line x1="495" y1="164" x2="578" y2="164" stroke="#316b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="578,164 569.5,169.2 569.5,158.8" fill="#316b9a"/>
+<rect x="590" y="128" width="132" height="72" rx="13" fill="#ffffff" stroke="#c8d7e1" stroke-width="2"/>
+<rect x="590" y="128" width="88" height="72" rx="13" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="1"/>
+<text x="634" y="171" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">24</text>
+<text x="700" y="171" text-anchor="middle" fill="#36a99a" font-family="Arial,sans-serif" font-size="21" font-weight="700">→</text>
+<line x1="725" y1="164" x2="808" y2="164" stroke="#316b9a" stroke-width="3" stroke-linecap="round"/>
+<polygon points="808,164 799.5,169.2 799.5,158.8" fill="#316b9a"/>
+<rect x="820" y="128" width="132" height="72" rx="13" fill="#ffffff" stroke="#c8d7e1" stroke-width="2"/>
+<rect x="820" y="128" width="88" height="72" rx="13" fill="#d9f2ed" stroke="#c8d7e1" stroke-width="1"/>
+<text x="864" y="171" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="21" font-weight="700">9</text>
+<text x="930" y="171" text-anchor="middle" fill="#36a99a" font-family="Arial,sans-serif" font-size="21" font-weight="700">→</text>
+<text x="991" y="171" text-anchor="middle" fill="#d96c5f" font-family="Arial,sans-serif" font-size="13" font-weight="700">null</text>
+<text x="150" y="235" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="14" font-weight="700">head</text>
+<line x1="150" y1="222" x2="150" y2="204" stroke="#316b9a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="150,204 155.2,212.5 144.8,212.5" fill="#316b9a"/>
+<text x="886" y="111" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="14" font-weight="700">tail</text>
+<line x1="860" y1="116" x2="860" y2="125" stroke="#316b9a" stroke-width="2" stroke-linecap="round"/>
+<polygon points="860,125 854.8,116.5 865.2,116.5" fill="#316b9a"/>
+<text x="480" y="282" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="14" font-weight="400">sequential access: O(n)     ·     insert/delete after a known node: O(1)</text>
+</svg>
