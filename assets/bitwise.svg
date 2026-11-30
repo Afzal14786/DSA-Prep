@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Bit positions are powers of two</title>
+<desc id="desc">Masks let you inspect, set, clear, toggle, and count bits.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Bit positions are powers of two</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Masks let you inspect, set, clear, toggle, and count bits.</text>
+<rect x="130" y="126" width="64" height="65" rx="9" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="162" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">1</text>
+<text x="162" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">7</text>
+<rect x="216" y="126" width="64" height="65" rx="9" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="248" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">0</text>
+<text x="248" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">6</text>
+<rect x="302" y="126" width="64" height="65" rx="9" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="334" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">1</text>
+<text x="334" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">5</text>
+<rect x="388" y="126" width="64" height="65" rx="9" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="420" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">1</text>
+<text x="420" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">4</text>
+<rect x="474" y="126" width="64" height="65" rx="9" fill="#fff0cf" stroke="#f0b84b" stroke-width="2"/>
+<text x="506" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">0</text>
+<text x="506" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">3</text>
+<rect x="560" y="126" width="64" height="65" rx="9" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="592" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">1</text>
+<text x="592" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">2</text>
+<rect x="646" y="126" width="64" height="65" rx="9" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="678" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">0</text>
+<text x="678" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">1</text>
+<rect x="732" y="126" width="64" height="65" rx="9" fill="#eaf2f6" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="764" y="168" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="24" font-weight="700">0</text>
+<text x="764" y="218" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="13" font-weight="400">0</text>
+<text x="476" y="254" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">bit index</text>
+<text x="475" y="291" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="17" font-weight="700">test i-th bit  →  n &amp; (1 &lt;&lt; i)</text>
+</svg>
