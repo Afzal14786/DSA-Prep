@@ -163,3 +163,30 @@ Common methods to resolve collisions include:
 | **Search** | $O(1)$ | $O(n)$ |
 
 > **Note:** The worst-case complexity occurs when all keys collide and end up in a single bucket, essentially degrading the hash table into a linked list. A good hash function is crucial to minimize collisions and maintain $O(1)$ performance.
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [main.cpp](main.cpp)
+
+### `questions`
+
+- [questions/countDistinct.cpp](questions/countDistinct.cpp)
+- [questions/majorityElement.cpp](questions/majorityElement.cpp)
+- [questions/maxSubArraySum.cpp](questions/maxSubArraySum.cpp)
+- [questions/pairSum.cpp](questions/pairSum.cpp)
+- [questions/subArraySum0.cpp](questions/subArraySum0.cpp)
+- [questions/subArraySumCountK.cpp](questions/subArraySumCountK.cpp)
+- [questions/ticket.cpp](questions/ticket.cpp)
+- [questions/unionIntersection.cpp](questions/unionIntersection.cpp)
+- [questions/validAnagram.cpp](questions/validAnagram.cpp)
+
+### `STL`
+
+- [STL/main.cpp](STL/main.cpp)
+
+<!-- END GENERATED CODE INDEX -->
