@@ -52,3 +52,15 @@ The [LeetCode index](./leetcode/README.md) lists the monthly collections and lin
 ## Assets and attribution
 
 Illustrations used by the topic notes are in [assets](./assets/). The collection is maintained as a personal study reference; see [LICENSE](./LICENSE) for repository licensing details.
+
+## Interactive learning site
+
+The Docusaurus site lives in [`website/`](./website/README.md). It generates its topic pages from the repository's `README.md` files and its solution catalogue from the existing `.cpp` files. Those repository files remain the content source of truth; edit them directly and the site refreshes the generated pages on the next start or build.
+
+```sh
+cd website
+npm install
+npm start
+```
+
+Explanations added for the site should build on the archived notes and keep their existing content intact. The separate author guide at `website/content/writing-a-solution.md` describes a repeatable way to document a new problem and its approaches.
