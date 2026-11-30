@@ -62,4 +62,15 @@ _[See the LR Rotation Implementation](./avl_tree.cpp)_
 
 ### RR Rotation  
 
-### RL Rotation  
+### RL Rotation
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [avl_tree.cpp](avl_tree.cpp)
+
+<!-- END GENERATED CODE INDEX -->
