@@ -1,5 +1,10 @@
 # Basic Implementation Of LinkedList  
 
+![Inserting a node by rewiring linked-list pointers](../../../../assets/linked-list-operations.svg)
+
+*Insertion changes links between nodes; no array shifting is needed.*
+
+
 
 
 **Some Important Function That Is Used In Linked List Frequently**  
@@ -652,3 +657,30 @@ void List<T>::reverse() {
     head = previous;
 }
 ```
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### Files in this section
+
+- [back.cpp](back.cpp)
+- [deleteNthNode.cpp](deleteNthNode.cpp)
+- [duplicate.cpp](duplicate.cpp)
+- [front.cpp](front.cpp)
+- [insert.cpp](insert.cpp)
+- [isCycle.cpp](isCycle.cpp)
+- [isSorted.cpp](isSorted.cpp)
+- [mergeSort.cpp](mergeSort.cpp)
+- [pop_back.cpp](pop_back.cpp)
+- [pop_front.cpp](pop_front.cpp)
+- [push_back.cpp](push_back.cpp)
+- [push_front.cpp](push_front.cpp)
+- [recursiveSearch.cpp](recursiveSearch.cpp)
+- [removeCycle.cpp](removeCycle.cpp)
+- [reverse.cpp](reverse.cpp)
+- [search.cpp](search.cpp)
+- [ZigZag.cpp](ZigZag.cpp)
+
+<!-- END GENERATED CODE INDEX -->
