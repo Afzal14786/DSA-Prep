@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Special matrices store structured values</title>
+<desc id="desc">Highlighted cells show common patterns; zero regions can often be omitted in compact storage.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Special matrices store structured values</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Highlighted cells show common patterns; zero regions can often be omitted in compact storage.</text>
+<text x="187" y="103" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">Diagonal</text>
+<rect x="112" y="125" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="136" y="154" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="162" y="125" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="186" y="154" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="212" y="125" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="236" y="154" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="112" y="173" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="136" y="202" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="162" y="173" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="186" y="202" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="212" y="173" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="236" y="202" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="112" y="221" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="136" y="250" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="162" y="221" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="186" y="250" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="212" y="221" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="236" y="250" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<text x="467" y="103" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">Upper triangular</text>
+<rect x="392" y="125" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="416" y="154" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="442" y="125" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="466" y="154" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="492" y="125" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="516" y="154" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="392" y="173" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="416" y="202" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="442" y="173" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="466" y="202" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="492" y="173" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="516" y="202" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="392" y="221" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="416" y="250" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="442" y="221" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="466" y="250" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="492" y="221" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="516" y="250" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<text x="747" y="103" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">Sparse</text>
+<rect x="672" y="125" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="696" y="154" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">1</text>
+<rect x="722" y="125" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="746" y="154" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="772" y="125" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="796" y="154" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="672" y="173" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="696" y="202" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="722" y="173" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="746" y="202" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="772" y="173" width="48" height="46" rx="5" fill="#36a99a" stroke="#c8d7e1" stroke-width="1"/>
+<text x="796" y="202" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="15" font-weight="700">2</text>
+<rect x="672" y="221" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="696" y="250" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="722" y="221" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="746" y="250" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<rect x="772" y="221" width="48" height="46" rx="5" fill="#ffffff" stroke="#c8d7e1" stroke-width="1"/>
+<text x="796" y="250" text-anchor="middle" fill="#b6c4cf" font-family="Arial,sans-serif" font-size="15" font-weight="700">0</text>
+<text x="480" y="304" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="15" font-weight="400">Represent only the entries the structure needs.</text>
+</svg>
