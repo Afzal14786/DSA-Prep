@@ -1,4 +1,9 @@
 # Recursion  
+
+![Recursive calls branching into smaller problems](../assets/recursion-tree.svg)
+
+*Each recursive call works toward a base case, then returns a result.*
+
 **What is recursion?**  
 `
 when a function call itself until a specified condition met **(base condition)**.
@@ -417,3 +422,59 @@ double tylorSeries3(int x, int n) {
     return tylorSeries3(x, n-1);
 }
 ```
+
+<!-- BEGIN GENERATED CODE INDEX -->
+## Code index
+
+Open a file below to view its implementation. Multiple approaches for a problem may be kept together in the same file.
+
+### `algorithm_&_questions`
+
+- [algorithm_&_questions/combinationsum_I.cpp](algorithm_%26_questions/combinationsum_I.cpp)
+- [algorithm_&_questions/combinationsum_II.cpp](algorithm_%26_questions/combinationsum_II.cpp)
+- [algorithm_&_questions/combinationsum_III.cpp](algorithm_%26_questions/combinationsum_III.cpp)
+- [algorithm_&_questions/combinationsum_IV.cpp](algorithm_%26_questions/combinationsum_IV.cpp)
+- [algorithm_&_questions/count_inversion.cpp](algorithm_%26_questions/count_inversion.cpp)
+- [algorithm_&_questions/m_coloring.cpp](algorithm_%26_questions/m_coloring.cpp)
+- [algorithm_&_questions/mergesort.cpp](algorithm_%26_questions/mergesort.cpp)
+- [algorithm_&_questions/n_queens.cpp](algorithm_%26_questions/n_queens.cpp)
+- [algorithm_&_questions/palindrome_partitioning.cpp](algorithm_%26_questions/palindrome_partitioning.cpp)
+- [algorithm_&_questions/palindrome_partitioning_ii.cpp](algorithm_%26_questions/palindrome_partitioning_ii.cpp)
+- [algorithm_&_questions/permutation.cpp](algorithm_%26_questions/permutation.cpp)
+- [algorithm_&_questions/permutation_ii.cpp](algorithm_%26_questions/permutation_ii.cpp)
+- [algorithm_&_questions/permutation_sequence.cpp](algorithm_%26_questions/permutation_sequence.cpp)
+- [algorithm_&_questions/quicksort.cpp](algorithm_%26_questions/quicksort.cpp)
+- [algorithm_&_questions/rat_in_maze.cpp](algorithm_%26_questions/rat_in_maze.cpp)
+- [algorithm_&_questions/subset_ii.cpp](algorithm_%26_questions/subset_ii.cpp)
+- [algorithm_&_questions/subset_sum_k.cpp](algorithm_%26_questions/subset_sum_k.cpp)
+- [algorithm_&_questions/subsets.cpp](algorithm_%26_questions/subsets.cpp)
+- [algorithm_&_questions/subsetsum.cpp](algorithm_%26_questions/subsetsum.cpp)
+- [algorithm_&_questions/sudoku-solver.cpp](algorithm_%26_questions/sudoku-solver.cpp)
+
+### `basic`
+
+- [basic/factorial.cpp](basic/factorial.cpp)
+- [basic/fibonachi.cpp](basic/fibonachi.cpp)
+- [basic/palindrome.cpp](basic/palindrome.cpp)
+- [basic/reverse.cpp](basic/reverse.cpp)
+- [basic/subsequence.cpp](basic/subsequence.cpp)
+- [basic/sum.cpp](basic/sum.cpp)
+
+### `questions`
+
+- [questions/AllOccurrences.cpp](questions/AllOccurrences.cpp)
+- [questions/ArraySorted.cpp](questions/ArraySorted.cpp)
+- [questions/BinarySearch.cpp](questions/BinarySearch.cpp)
+- [questions/BinaryString.cpp](questions/BinaryString.cpp)
+- [questions/Combination.cpp](questions/Combination.cpp)
+- [questions/Factorial.cpp](questions/Factorial.cpp)
+- [questions/Fibonachi.cpp](questions/Fibonachi.cpp)
+- [questions/FirstOccurrence.cpp](questions/FirstOccurrence.cpp)
+- [questions/FriendPairingProblem.cpp](questions/FriendPairingProblem.cpp)
+- [questions/Power.cpp](questions/Power.cpp)
+- [questions/RemoveDuplicateString.cpp](questions/RemoveDuplicateString.cpp)
+- [questions/TilingProblem.cpp](questions/TilingProblem.cpp)
+- [questions/TowerOfHonai.cpp](questions/TowerOfHonai.cpp)
+- [questions/TylorSeries.cpp](questions/TylorSeries.cpp)
+
+<!-- END GENERATED CODE INDEX -->
