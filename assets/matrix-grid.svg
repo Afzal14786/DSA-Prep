@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">A 2D array is addressed by row and column</title>
+<desc id="desc">Spiral traversal example: visit the outer boundary, then move inward.</desc>
+<rect width="960" height="330" rx="24" fill="#f6f9fb"/>
+<text x="36" y="42" fill="#13283f" font-family="Arial,sans-serif" font-size="22" font-weight="700">A 2D array is addressed by row and column</text>
+<text x="36" y="68" fill="#607589" font-family="Arial,sans-serif" font-size="13">Spiral traversal example: visit the outer boundary, then move inward.</text>
+<rect x="220" y="112" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="259" y="140" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">4</text>
+<rect x="320" y="112" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="359" y="140" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">8</text>
+<rect x="420" y="112" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="459" y="140" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">2</text>
+<rect x="520" y="112" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="559" y="140" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">5</text>
+<rect x="220" y="170" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="259" y="198" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">1</text>
+<rect x="320" y="170" width="78" height="44" rx="7" fill="#ffffff" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="359" y="198" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">7</text>
+<rect x="420" y="170" width="78" height="44" rx="7" fill="#ffffff" stroke="#c8d7e1" stroke-width="1.5"/>
+<text x="459" y="198" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">3</text>
+<rect x="520" y="170" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="559" y="198" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">9</text>
+<rect x="220" y="228" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="259" y="256" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">6</text>
+<rect x="320" y="228" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="359" y="256" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">0</text>
+<rect x="420" y="228" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="459" y="256" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">2</text>
+<rect x="520" y="228" width="78" height="44" rx="7" fill="#d9f2ed" stroke="#36a99a" stroke-width="1.5"/>
+<text x="559" y="256" text-anchor="middle" fill="#13283f" font-family="Arial,sans-serif" font-size="16" font-weight="700">8</text>
+<text x="259" y="95" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">col 0</text>
+<text x="359" y="95" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">col 1</text>
+<text x="459" y="95" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">col 2</text>
+<text x="559" y="95" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">col 3</text>
+<text x="198" y="139" text-anchor="end" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">row 0</text>
+<text x="198" y="197" text-anchor="end" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">row 1</text>
+<text x="198" y="255" text-anchor="end" fill="#607589" font-family="Arial,sans-serif" font-size="12" font-weight="400">row 2</text>
+<text x="705" y="145" text-anchor="middle" fill="#316b9a" font-family="Arial,sans-serif" font-size="19" font-weight="700">matrix[row][col]</text>
+<text x="705" y="177" text-anchor="middle" fill="#607589" font-family="Arial,sans-serif" font-size="14" font-weight="400">O(1) indexed access</text>
+</svg>
